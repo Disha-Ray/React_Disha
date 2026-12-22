@@ -1,12 +1,13 @@
 
 import './App.css'
+import Accordion from './components/accordion'
 
 function App() {
 
 
   return (
     <>
-     <h1>welcome</h1>
+     <Accordion/>
     </>
   )
 }
